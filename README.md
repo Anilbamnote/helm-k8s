@@ -42,32 +42,7 @@ Version controlled releases.
 inshort:
 Helm is a Kubernetes package manager used to deploy and manage applications using reusable charts. It simplifies configuration management, version control, upgrades, and rollbacks in production environments.
 
-sh---
-rm -rf templates/*
-     kubectl create deploy my-deployment --image=nginx --dyr-run=client -o yaml > dep.yaml
-      kubectl cteate deploy my-dep --image=nginx --dry-run=client -o yaml > dep.yaml
-      ls
-      vim dep.yaml 
-      cat dep.yaml 
-     rm -rf  dep.yaml 
-     kubectl create deploy my-dep --image=nginx --dry-run=client -o yaml > templates/dep.yaml
-    kubectl create service nodeport my-svc --tcp=80:80 --dry-run=client -o yaml > templates/svc1.yml
-     cd templates/
-     ls
-     cat dep.yaml 
-     cd
-     ls
-      heml install first-relese .
-    helm install first-relese .
-     helm install first-relese .ls
-     ls
-     cd my-1st-chart/
-     ls
-     helm install first-relese .
-     kubectl get deploy
-     kubectl get svc
-     helm list
-     helm install web-relese .
-     ls
-     kubectl get deploy
-     ---
+#My First Helm Chart – Deployment Steps
+##Clean Templates Directory
+```rm -rf templates/*
+```
