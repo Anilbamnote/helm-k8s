@@ -1,0 +1,6 @@
+deployment:
+    name: web-server
+    image: httpd
+    replica: 2
+service:
+    name: web-svc    
